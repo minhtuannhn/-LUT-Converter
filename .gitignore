@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+node_modules/
+electron-app/node_modules/
+electron-app/dist/
+New folder/
